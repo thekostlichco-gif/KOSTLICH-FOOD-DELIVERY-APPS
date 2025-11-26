@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "523521696093",
+    "project_id": "go4food-4d84d",
+    "storage_bucket": "go4food-4d84d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523521696093:android:64373089c17db4429788b4",
+        "android_client_info": {
+          "package_name": "com.go4food.customers"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "523521696093-a2b0s3faoq42c3411f4ia0ldl6uv8q67.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.go4food.customers",
+            "certificate_hash": "2fe8d8c1b0d39af2eb867ff19f45de989ad066a0"
+          }
+        },
+        {
+          "client_id": "523521696093-hoehbta3id1ijn908d4m2d4sqmd4vojk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxrKJYBQLsiKCVlSFNd_YtWrmxSZy4AHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "523521696093-hoehbta3id1ijn908d4m2d4sqmd4vojk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
